@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitchen Studio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">Kitchen Studio</div>
+
+<ul>
+<li><a href="index.html">Главная</a></li>
+<li><a href="catalog.html">Каталог</a></li>
+<li><a href="about.html">О компании</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h1>Кухни на заказ премиум-класса</h1>
+<p>Современные решения для вашего дома</p>
+<a href="catalog.html" class="btn">Смотреть каталог</a>
+</div>
+</header>
+
+<section class="advantages">
+<div class="adv">
+<h3>10 лет опыта</h3>
+</div>
+
+<div class="adv">
+<h3>Гарантия 5 лет</h3>
+</div>
+
+<div class="adv">
+<h3>Бесплатный замер</h3>
+</div>
+</section>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
